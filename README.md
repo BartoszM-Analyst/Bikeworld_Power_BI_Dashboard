@@ -1,5 +1,9 @@
 # 🚴 BikeWorld Power BI Sales Dashboard
 
+<img width="1088" height="632" alt="image" src="https://github.com/user-attachments/assets/64705dbb-3ffe-4af5-bc06-ac8e8e198bf4" />
+
+<img width="1092" height="628" alt="image" src="https://github.com/user-attachments/assets/6411ec7e-70a9-4c06-bca1-84128622f2f6" />
+
 Interactive **Sales Analytics Dashboard** created in **Power BI** to
 analyze BikeWorld sales performance across time, regions, sales
 channels, product categories, and customer demographics.
